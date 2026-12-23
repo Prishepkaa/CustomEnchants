@@ -1,0 +1,236 @@
+# CustomEnchants config
+# enabled: true/false
+# max-level: max level for /cenchant and effects
+
+enchants:
+  lifesteal:
+    enabled: true
+    max-level: 3
+    # heal percent of dealt damage per level
+    heal-percent-per-level: 10
+  autosmelt:
+    enabled: true
+    max-level: 1
+  veinminer:
+    enabled: true
+    max-level: 3
+    # max extra blocks broken = level * blocks-per-level
+    blocks-per-level: 6
+  xpboost:
+    enabled: true
+    max-level: 3
+    # extra xp multiplier bonus per level (0.5 = +50% per level)
+    bonus-per-level: 0.5
+  poison:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 20
+    duration-seconds: 3
+  area:
+    enabled: true
+    # level 1 = 2x2, 2 = 3x3, 3 = 4x4, 4 = 5x5
+    max-level: 4
+  thunder:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 15
+  magnet:
+    enabled: true
+    max-level: 1
+    # pickup radius in blocks
+    radius: 6
+  fortune:
+    enabled: true
+    max-level: 3
+    # extra drop chance percent per level (adds one more drop roll)
+    chance-per-level: 25
+  unbreaking:
+    enabled: true
+    max-level: 3
+    # chance percent per level to ignore durability loss
+    save-chance-per-level: 20
+  swiftness:
+    enabled: true
+    max-level: 3
+  smite:
+    enabled: true
+    max-level: 5
+    # extra damage per level against undead
+    extra-damage-per-level: 2.5
+  bane_arthropods:
+    enabled: true
+    max-level: 5
+    # extra damage per level against spiders/silverfish/endermites/bees
+    extra-damage-per-level: 2.5
+  protection:
+    enabled: true
+    max-level: 4
+    # damage reduction percent per level
+    reduce-percent-per-level: 4
+  thorns:
+    enabled: true
+    max-level: 3
+    # reflect percent of incoming damage per level
+    reflect-percent-per-level: 15
+  regeneration:
+    enabled: true
+    max-level: 2
+    # heal hearts per tick interval
+    heal-per-level: 0.5
+  fire_shield:
+    enabled: true
+    max-level: 2
+    # seconds attacker burns per level
+    burn-seconds-per-level: 2
+  jump:
+    enabled: true
+    max-level: 2
+  feather:
+    enabled: true
+    max-level: 1
+  aqua:
+    enabled: true
+    max-level: 1
+  fire_resist:
+    enabled: true
+    max-level: 1
+  mending:
+    enabled: true
+    max-level: 3
+    # durability repaired per level every 5 seconds
+    repair-per-level: 1
+  execute:
+    enabled: true
+    max-level: 3
+    # extra damage percent per level when target is below 30% health
+    extra-percent-per-level: 25
+  fire_blade:
+    enabled: true
+    max-level: 3
+    # burn seconds per level
+    burn-seconds-per-level: 3
+  rage:
+    enabled: true
+    max-level: 3
+    # chance percent per level to deal double damage
+    chance-per-level: 10
+  shockwave:
+    enabled: true
+    max-level: 3
+    # damage percent per level to nearby entities
+    damage-percent-per-level: 40
+    # radius in blocks = 2 + level
+  mace_thunder:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 15
+  heavy:
+    enabled: true
+    max-level: 3
+    # extra damage per level
+    extra-damage-per-level: 2.0
+  haste:
+    enabled: true
+    max-level: 2
+  night_vision:
+    enabled: true
+    max-level: 1
+  slowness:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 20
+    duration-seconds: 3
+  wither:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 15
+    duration-seconds: 3
+  critical:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 15
+    # extra damage multiplier per level (0.5 = +50%)
+    extra-multiplier-per-level: 0.5
+  looting:
+    enabled: true
+    max-level: 3
+    # extra drop chance percent per level
+    chance-per-level: 25
+  vitality:
+    enabled: true
+    max-level: 3
+    # extra hearts per level
+    hearts-per-level: 2
+  crush:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 20
+    duration-seconds: 3
+  levitation:
+    enabled: true
+    max-level: 3
+    # chance percent per level
+    chance-per-level: 20
+    duration-seconds: 2
+  night_walker:
+    enabled: true
+    max-level: 1
+  berserk:
+    enabled: true
+    max-level: 3
+    # chance percent per level to get Strength
+    chance-per-level: 20
+    duration-seconds: 5
+  sturdy:
+    enabled: true
+    max-level: 3
+    # knockback reduction percent per level
+    reduce-percent-per-level: 20
+  frost_walker:
+    enabled: true
+    max-level: 3
+    # chance percent per level to slow attacker
+    chance-per-level: 25
+    duration-seconds: 3
+  bonus:
+    enabled: true
+    max-level: 2
+
+# Bonus when all 4 armor pieces have custom enchants
+full-set:
+  enabled: true
+  # extra levels to all armor enchant effects
+  bonus-levels: 1
+  # give Resistance I while full set is worn
+  resistance: true
+
+# Enchanting table support
+enchanting-table:
+  enabled: true
+  # chance percent that a custom enchant appears on an item from the table
+  chance: 15
+  # max custom enchant level that can appear
+  max-level: 2
+
+messages:
+  prefix: "&8[&dCustomEnchants&8] &r"
+  no-permission: "&cНедостаточно прав."
+  player-only: "&cКоманда только для игрока."
+  no-item: "&cВозьми предмет в основную руку."
+  unknown-enchant: "&cНеизвестное зачарование: &e%name%&c. Список: &e/cenchant list"
+  bad-level: "&cУровень должен быть числом от 1 до %max%."
+  applied: "&aЗачарование &d%enchant% %level% &aприменено к предмету."
+  removed: "&aЗачарование &d%enchant% &aудалено с предмета."
+  not-present: "&cНа предмете нет зачарования &e%enchant%&c."
+  wrong-item: "&cЗачарование &e%enchant% &cнельзя применить к этому предмету."
+  list-header: "&dКастомные зачарования:"
+  list-entry: "&8- &d%name% &7(макс. %max%) &8- &f%desc%"
+  menu-title: "&8» &dЗачарования &8«"
+  usage: "&e/cenchant [меню] | /cenchant <зачарование> [уровень] | /cenchant remove <зачарование> | /cenchant list"

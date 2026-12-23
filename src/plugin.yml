@@ -1,0 +1,18 @@
+name: CustomEnchants
+version: 1.0.0
+main: com.buffy.customenchants.CustomEnchants
+api-version: '26.3'
+author: Buffy
+description: Custom enchantments for 1.21.x
+
+commands:
+  cenchant:
+    description: Apply or remove a custom enchantment on the item in hand
+    usage: /cenchant <enchant|list|remove> [level]
+    aliases: [ce, customenchant]
+    permission: customenchants.admin
+
+permissions:
+  customenchants.admin:
+    description: Allows managing custom enchantments
+    default: op
